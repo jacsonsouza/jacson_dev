@@ -17,7 +17,7 @@ gem 'stimulus-rails'
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
 gem 'jbuilder'
 # Rails Internationalization (I18n) API [https://github.com/svenfuchs/rails-i18n]
-gem 'rails-i18n', '~> 8.1.0'
+gem 'rails-i18n', '~> 8.1.2'
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
@@ -40,12 +40,12 @@ gem 'kamal', require: false
 gem 'thruster', require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-gem 'image_processing', '~> 2.2'
+gem 'image_processing', '~> 2.3'
 gem 'mini_magick', '~> 5.0' # image_processing >= 2 treats it as a soft dependency
 
 gem 'active_link_to'
 gem 'ahoy_matey'
-gem 'aws-sdk-s3', '~> 1.237', require: false
+gem 'aws-sdk-s3', '~> 1.247', require: false
 gem 'chartkick'
 gem 'devise', '~> 5.0'
 gem 'groupdate'
@@ -63,7 +63,7 @@ group :development, :test do
 end
 
 group :development do
-  gem 'herb', '~> 0.11.1', require: false
+  gem 'herb', '~> 0.11.3', require: false
   gem 'rubocop', require: false
   gem 'rubocop-capybara', require: false
   gem 'rubocop-factory_bot', require: false
@@ -76,7 +76,7 @@ group :test do
   gem 'capybara'
   gem 'capybara-screenshot'
   gem 'rails-controller-testing'
-  gem 'selenium-webdriver', '4.52.0'
+  gem 'selenium-webdriver', '4.54.0'
   gem 'shoulda-context', '~> 3.0.0.rc1'
   gem 'shoulda-matchers', '~> 8.0'
   gem 'simplecov', require: false
